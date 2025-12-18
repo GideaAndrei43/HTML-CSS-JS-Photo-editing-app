@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f2f2f2;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+canvas {
+  border: 2px solid #000;
+  margin-top: 15px;
+  cursor: crosshair;
+  background-color: #fff;
+}
+
+.controale button,
+.resize button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.resize {
+  margin-top: 10px;
+}
+
+#dropZone {
+  border: 2px dashed #888;
+  border-radius: 10px;
+  width: 400px;
+  height: 50px;
+  margin: 20px auto;
+  background-color: #fafafa;
+  transition: 0.3s;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 16px;
+}
+
+#dropZone.dragover {
+  background-color: #e0e0ff;
+  border-color: #555;
+  color: #333;
+}
+
+.sliders label {
+  display: block;
+  margin-top: 10px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+#btnSalvare {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+#btnSalvare:hover {
+    background-color: #45a049;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+#btnSalvare:active {
+    background-color: #3e8e41;
+    transform: translateY(0);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}

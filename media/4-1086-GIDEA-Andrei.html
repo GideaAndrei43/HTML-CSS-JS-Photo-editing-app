@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Editor Fotografii</title>
+    <link rel="stylesheet" href="4-1086-GIDEA-Andrei.css">
+   
+</head>
+<body>
+
+<h2>Editor Fotografii</h2>
+
+<div>
+<div id="dropZone">Trage imaginea aici sau click pentru a selecta</div>
+<input type="file" id="inputImagine" accept="image/*" style="display:none;">
+</div>
+
+<div class="sliders">
+    <label>Luminozitate</label>
+    <input type="range" min="-100" max="100" value="0" id="sliderLuminozitate">
+
+    <label>Exposure</label>
+    <input type="range" min="-100" max="100" value="0" id="sliderExposure">
+
+    <label>Tint</label>
+    <input type="range" min="-100" max="100" value="0" id="sliderTint">
+
+    <label>Hue</label>
+    <input type="range" min="-180" max="180" value="0" id="sliderHue">
+</div>
+
+<div class="buttons">
+    <button onclick="toggleEffect('grayscale')">Alb-Negru</button>
+    <button onclick="toggleEffect('sepia')">Sepia</button>
+    <button onclick="toggleEffect('invert')">Invert</button>
+    <button onclick="toggleEffect('rio')">Rio</button>
+    <button onclick="cropSelection()">Crop</button>
+    <button onclick="aplicaSelectia()">Aplică selecția</button>
+    <button onclick="clearSelection()">Șterge selecția</button>
+</div>
+
+<canvas id="zonaDesen"></canvas>
+<br>
+<button id="btnSalvare">Salvează</button>
+
+<script src="4-1086-GIDEA-Andrei.js"></script>
+</body>
+</html>
